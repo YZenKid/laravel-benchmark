@@ -27,11 +27,11 @@ node benchmark/chart-runs.mjs  # results/chart-runs.png (each run 1 to 7)
 
 PHP 259 rps · Go 20.140 rps · Rust 23.765 rps. Semua run 0% gagal.
 
-![Request per detik, median 7 run](benchmark/results/chart-rps.png)
+![Request per detik, median 7 run](benchmark/results/chart-rps.png?v=2)
 
 Per run (run 1 sampai 7), skala sama untuk semua run:
 
-![Request per detik per run](benchmark/results/chart-runs.png)
+![Request per detik per run](benchmark/results/chart-runs.png?v=2)
 
 Go dan Rust berdekatan dan saling bergantian urutan antar run, jadi tidak ada
 pemenang pasti di antara keduanya. Rentang PHP 194 sampai 381 rps.
