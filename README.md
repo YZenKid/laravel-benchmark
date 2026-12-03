@@ -28,18 +28,27 @@ npm run check -- --json
 npm run render
 ```
 
-## Hasil (median 7 run)
+## Hasil (median 7 run, Docker 1 core / 1 GB)
 
-PHP 321 rps · Go 6.005 rps · Rust 6.671 rps. Semua run 0% gagal.
+PHP 259 rps · Go 20.140 rps · Rust 23.765 rps. Semua run 0% gagal.
+
+![Request per detik, median 7 run](benchmark/results/chart-rps.png)
+
+Per run (run 1 sampai 7), skala sama untuk semua run:
+
+![Request per detik per run](benchmark/results/chart-runs.png)
+
+Go dan Rust berdekatan dan saling bergantian urutan antar run, jadi tidak ada
+pemenang pasti di antara keduanya. Rentang PHP 194 sampai 381 rps.
+
 Build pertama tanpa cache: PHP 7,89 s, Go 64,41 s, Rust 332,26 s. Build dengan
-cache: 4,14 s, 0,21 s, 0,19 s.
+cache: 4,14 s, 0,21 s, 0,19 s. Build diukur di host, bukan di Docker.
 
-Mesin dipakai bersamaan dengan render lain saat run ini (load 20 sampai 35).
-Sebelum publish, ulang di mesin yang sepi. Detail di `benchmark/README.md`.
+Detail spesifikasi dan cara ulang ada di `benchmark/README.md`.
 
 ## Keluaran
 
 - Grafik median: `benchmark/results/chart-rps.png`
 - Grafik per run (1 sampai 7): `benchmark/results/chart-runs.png`
-- Video: `video/renders/` (1920×1080, 30 fps, 44,4 detik). Lihat `video/REVIEW.md`.
-- Naskah voiceover 8 menit: `video/NASKAH-LONGFORM.md`
+- Video: `video/renders/` (1920×1080, 60 fps, 5 menit 57 detik). Lihat `video/REVIEW.md`.
+- Naskah voiceover: `video/NASKAH-LONGFORM.md` (sekitar 6 menit)
