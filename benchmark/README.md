@@ -55,21 +55,19 @@ node benchmark/chart.mjs       # results/chart-rps.png (median per stack)
 node benchmark/chart-runs.mjs  # results/chart-runs.png (each run 1 to 7)
 ```
 
-## Hasil (median 7 run)
+## Hasil (median 7 run, Docker 1 core / 1 GB)
 
-| stack | request/detik | min | max | p95 | 
+| stack | request/detik | min | max | p95 |
 |---|---:|---:|---:|---:|
-| PHP | 321 | 143 | 348 | 68,32 ms |
-| Go | 6.005 | 5.411 | 6.226 | 4,08 ms |
-| Rust | 6.671 | 5.663 | 7.316 | 3,50 ms |
+| PHP | 259 | 194 | 381 | 92,38 ms |
+| Go | 20.140 | 18.849 | 36.102 | 1,39 ms |
+| Rust | 23.765 | 22.485 | 43.371 | 0,87 ms |
 
 Grafik median: `results/chart-rps.png`. Grafik per run: `results/chart-runs.png`. Mentah: `results/<stack>-run{1..7}.json`,
-ringkas: `results/summary.json`.
+ringkas: `results/summary.json`. Semua run 0% request gagal.
 
-**Kondisi mesin saat run ini:** mesin dipakai bersamaan dengan render video
-HyperFrames dari sesi lain. Load 1 menit berada di 20 sampai 35 pada 20 core
-sepanjang run (lihat log `load1 before` di output `run.sh`). Angka ini bisa lebih
-tinggi kalau mesin sepi. Sebelum publish, jalankan ulang di kondisi yang sepi.
+Go dan Rust berdekatan dan saling bergantian urutan antar run, jadi tidak ada pemenang pasti.
+Hasil run native (tanpa Docker, 321 / 6.005 / 6.671) ada di `results-native-7run/`.
 
 ## Build time: pertama tanpa cache vs berikutnya dengan cache
 

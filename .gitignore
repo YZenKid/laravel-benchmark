@@ -11,3 +11,6 @@ video/.hyperframes/
 node_modules/
 *.log
 .DS_Store
+
+# Video project lives outside the public repo; keep it on disk only
+video/
