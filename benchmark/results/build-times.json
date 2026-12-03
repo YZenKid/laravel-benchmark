@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-03T09:56:44.677Z",
+  "definition": {
+    "cold": "Build artifacts and all dependency caches for this stack removed before the command runs.",
+    "warm": "Same build command run again immediately, with the caches produced by the cold build."
+  },
+  "stacks": {
+    "php": {
+      "command": "composer install --no-dev --prefer-dist",
+      "cold": 7.89,
+      "warm": 4.14
+    },
+    "go": {
+      "command": "go mod download && go build",
+      "cold": 64.41,
+      "warm": 0.21,
+      "coldDownload": 5.39,
+      "coldCompile": 59.02
+    },
+    "rust": {
+      "command": "cargo build --release --locked",
+      "cold": 332.26,
+      "warm": 0.19
+    }
+  }
+}

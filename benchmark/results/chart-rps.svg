@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960">
+<rect width="1600" height="960" fill="#F3EFE6"/>
+<text x="150" y="95" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#141414">Request per detik, 7 run k6</text>
+<text x="150" y="140" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#524E46">Bar = median. Garis = min sampai max. Titik = satu run. 12 VU, 12 detik per run.</text>
+<line x1="150" y1="760" x2="1540" y2="760" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="134" y="769" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">0</text>
+<line x1="150" y1="620" x2="1540" y2="620" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="134" y="629" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">2,000</text>
+<line x1="150" y1="480" x2="1540" y2="480" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="134" y="489" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">4,000</text>
+<line x1="150" y1="340" x2="1540" y2="340" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="134" y="349" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">6,000</text>
+<line x1="150" y1="200" x2="1540" y2="200" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="134" y="209" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">8,000</text>
+<rect x="271.66666666666663" y="741.8952" width="220" height="18.104799999999955" fill="#1E4E8C" fill-opacity="0.85" stroke="#141414" stroke-width="3"/>
+<line x1="381.66666666666663" y1="746.4027284607013" x2="381.66666666666663" y2="733.3405149060729" stroke="#141414" stroke-width="4"/>
+<line x1="351.66666666666663" y1="746.4027284607013" x2="411.66666666666663" y2="746.4027284607013" stroke="#141414" stroke-width="4"/>
+<line x1="351.66666666666663" y1="733.3405149060729" x2="411.66666666666663" y2="733.3405149060729" stroke="#141414" stroke-width="4"/>
+<circle cx="321.66666666666663" cy="733.3405149060729" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="341.66666666666663" cy="733.8211777359893" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="361.66666666666663" cy="738.4075555229348" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="381.66666666666663" cy="742.660463165435" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="401.66666666666663" cy="746.4027284607013" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="421.66666666666663" cy="742.3630351171374" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="441.66666666666663" cy="741.8948853155239" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<text x="381.66666666666663" y="707.3405149060729" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#1E4E8C">259</text>
+<text x="381.66666666666663" y="820" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#141414">Laravel PHP</text>
+<text x="381.66666666666663" y="860" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">p95 92.38 ms · min 194 · max 381</text>
+<rect x="734.9999999999999" y="-649.779" width="220" height="1409.779" fill="#D9381E" fill-opacity="0.85" stroke="#141414" stroke-width="3"/>
+<line x1="844.9999999999999" y1="-559.4126328482948" x2="844.9999999999999" y2="-1767.1567658756649" stroke="#141414" stroke-width="4"/>
+<line x1="814.9999999999999" y1="-559.4126328482948" x2="874.9999999999999" y2="-559.4126328482948" stroke="#141414" stroke-width="4"/>
+<line x1="814.9999999999999" y1="-1767.1567658756649" x2="874.9999999999999" y2="-1767.1567658756649" stroke="#141414" stroke-width="4"/>
+<circle cx="784.9999999999999" cy="-649.7792765755471" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="804.9999999999999" cy="-1595.7306312650799" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="824.9999999999999" cy="-1767.1567658756649" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="844.9999999999999" cy="-1579.6059851538644" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="864.9999999999999" cy="-559.4126328482948" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="884.9999999999999" cy="-609.4056410913765" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="904.9999999999999" cy="-631.8045045129327" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<text x="844.9999999999999" y="-1793.1567658756649" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#D9381E">20,140</text>
+<text x="844.9999999999999" y="820" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#141414">Laravel Go</text>
+<text x="844.9999999999999" y="860" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">p95 1.39 ms · min 18,849 · max 36,102</text>
+<rect x="1198.3333333333333" y="-903.5731000000001" width="220" height="1663.5731" fill="#1B6B44" fill-opacity="0.85" stroke="#141414" stroke-width="3"/>
+<line x1="1308.3333333333333" y1="-813.9570985686469" x2="1308.3333333333333" y2="-2275.957900628018" stroke="#141414" stroke-width="4"/>
+<line x1="1278.3333333333333" y1="-813.9570985686469" x2="1338.3333333333333" y2="-813.9570985686469" stroke="#141414" stroke-width="4"/>
+<line x1="1278.3333333333333" y1="-2275.957900628018" x2="1338.3333333333333" y2="-2275.957900628018" stroke="#141414" stroke-width="4"/>
+<circle cx="1248.3333333333333" cy="-865.9105430453685" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1268.3333333333333" cy="-903.5730132539823" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1288.3333333333333" cy="-2063.3297490265677" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1308.3333333333333" cy="-2275.957900628018" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1328.3333333333333" cy="-1637.2473553759119" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1348.3333333333333" cy="-813.9570985686469" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<circle cx="1368.3333333333333" cy="-869.2289472064074" r="9" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+<text x="1308.3333333333333" y="-2301.957900628018" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#1B6B44">23,765</text>
+<text x="1308.3333333333333" y="820" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#141414">Laravel Rust</text>
+<text x="1308.3333333333333" y="860" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">p95 0.87 ms · min 22,485 · max 43,371</text>
+<text x="150" y="920" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#524E46">Mesin dipakai bersama render lain saat run (load 20 sampai 35). Angka mentah: benchmark/results/summary.json</text>
+</svg>

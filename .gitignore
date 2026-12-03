@@ -1,0 +1,13 @@
+# Upstream clones: each has its own repository, rebuild with the commands in README.md
+repos/
+# Local toolchains and caches (Go, Rust, Composer, k6 binaries)
+.tools/
+# Rendered videos are large; publish them on YouTube, not in git
+video/renders/
+video/thumbnail-youtube-v1.png
+# Generated build output and HyperFrames runtime state
+video/.hyperframes/
+.hyperframes/
+node_modules/
+*.log
+.DS_Store

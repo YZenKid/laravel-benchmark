@@ -1,0 +1,53 @@
+{
+  "generated": "2026-12-03T13:36:08.248Z",
+  "host": {
+    "cpuModel": "13th Gen Intel(R) Core(TM) i7-1370P",
+    "logicalCpus": 20,
+    "memoryGiB": 62.4,
+    "kernel": "7.2.15-1-omarchy",
+    "loadAvgAtSpec": "8.70 9.15 6.66"
+  },
+  "docker": {
+    "version": "29.9.2",
+    "storageDriver": "overlayfs",
+    "limitsPerContainer": {
+      "cpus": 1,
+      "memory": "1g",
+      "memorySwap": "1g"
+    },
+    "publishedOn": "127.0.0.1 (host ports 9101-9103, container port 8080)"
+  },
+  "k6": {
+    "version": "k6 v2.4.0 (commit/dd9395906d, go1.26.11, linux/amd64)"
+  },
+  "profile": {
+    "vus": 12,
+    "duration": "12s",
+    "runsPerStack": 7,
+    "endpoints": {
+      "php": "/benchmark",
+      "go": "/api/benchmark",
+      "rust": "/benchmark"
+    }
+  },
+  "stacks": {
+    "php": {
+      "commit": "f32d701 [13.x] Render JSON exceptions for the API root path (#6891)",
+      "image": "laravel-bench-php",
+      "imageId": "sha256:2186edbb290592d571d6083a8dca329292a46585c07a209a5a4d7b638e4a3e94",
+      "toolchainInImage": "PHP 8.5.13 (cli) (built: Nov 24 2026 04:20:21) (NTS)\nCopyright (c) The PHP Group\nBuilt by https://github.com/docker-library/php\nZend Engine v4.5.13, Copyright (c) Zend Technologies\n    with Zend OPcache v8.5.13, Copyright (c), by Zend Technologies"
+    },
+    "go": {
+      "commit": "37f2331 Require go.laravel.com v0.1.1",
+      "image": "laravel-bench-go",
+      "imageId": "sha256:35fb1643bcd90e06360e5070efe028150569b61ba017a74e1e310784c472b5fa",
+      "toolchainInImage": "go version go1.27.4 linux/amd64"
+    },
+    "rust": {
+      "commit": "53c0ea1 Guard Welcome WebGPU terrain against early unmount and init leaks (#107)",
+      "image": "laravel-bench-rust",
+      "imageId": "sha256:e1f115274d5d50203b46479675b547b2a0f4458a078c95a7f72099b842dba62d",
+      "toolchainInImage": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+    }
+  }
+}
