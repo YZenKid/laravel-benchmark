@@ -23,7 +23,10 @@ const top = 200;
 const bottom = 200;
 const plotW = W - left - right;
 const plotH = H - top - bottom;
-const yMax = 8000; // one fixed scale for all three bars
+// One fixed scale for all three bars, sized to the largest run (rounded up to 10,000).
+const allRuns = Object.values(summary.stacks).flatMap(s => s.runs.map(r => r.rps));
+const yMax = Math.ceil(Math.max(...allRuns) / 10000) * 10000;
+const step = yMax / 4;
 const yOf = v => top + plotH - (v / yMax) * plotH;
 const slot = plotW / stacks.length;
 const barW = 220;
@@ -35,7 +38,7 @@ out.push(`<rect width="${W}" height="${H}" fill="#F3EFE6"/>`);
 out.push(`<text x="${left}" y="95" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#141414">Request per detik, 7 run k6</text>`);
 out.push(`<text x="${left}" y="140" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#524E46">Bar = median. Garis = min sampai max. Titik = satu run. 12 VU, 12 detik per run.</text>`);
 
-for (const t of [0, 2000, 4000, 6000, 8000]) {
+for (let t = 0; t <= yMax; t += step) {
   const yy = yOf(t);
   out.push(`<line x1="${left}" y1="${yy}" x2="${W - right}" y2="${yy}" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>`);
   out.push(`<text x="${left - 16}" y="${yy + 9}" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">${fmt(t)}</text>`);
@@ -68,7 +71,7 @@ stacks.forEach((s, i) => {
   out.push(`<text x="${cx}" y="${yBase + 100}" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">p95 ${st.p95Ms.toFixed(2)} ms · min ${fmt(min)} · max ${fmt(max)}</text>`);
 });
 
-out.push(`<text x="${left}" y="${H - 40}" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#524E46">Mesin dipakai bersama render lain saat run (load 20 sampai 35). Angka mentah: benchmark/results/summary.json</text>`);
+out.push(`<text x="${left}" y="${H - 40}" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#524E46">Docker, 1 core dan 1 GB per container. Angka mentah: benchmark/results/summary.json</text>`);
 out.push(`</svg>`);
 
 const svgPath = path.join(results, 'chart-rps.svg');
