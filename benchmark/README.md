@@ -51,7 +51,8 @@ cd Laravel-Benchmark
 bash benchmark/run.sh          # server, 21x k6, results/
 node benchmark/build.mjs       # build dingin tanpa cache, lalu build hangat
 node benchmark/aggregate.mjs   # median dan build time -> results/summary.json
-node benchmark/chart.mjs       # results/chart-rps.png
+node benchmark/chart.mjs       # results/chart-rps.png (median per stack)
+node benchmark/chart-runs.mjs  # results/chart-runs.png (each run 1 to 7)
 ```
 
 ## Hasil (median 7 run)
@@ -62,7 +63,7 @@ node benchmark/chart.mjs       # results/chart-rps.png
 | Go | 6.005 | 5.411 | 6.226 | 4,08 ms |
 | Rust | 6.671 | 5.663 | 7.316 | 3,50 ms |
 
-Grafik: `results/chart-rps.png`. Mentah: `results/<stack>-run{1..7}.json`,
+Grafik median: `results/chart-rps.png`. Grafik per run: `results/chart-runs.png`. Mentah: `results/<stack>-run{1..7}.json`,
 ringkas: `results/summary.json`.
 
 **Kondisi mesin saat run ini:** mesin dipakai bersamaan dengan render video

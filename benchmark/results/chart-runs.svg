@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000">
+<rect width="1800" height="1000" fill="#F3EFE6"/>
+<text x="170" y="90" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="bold" fill="#141414">Request per detik, per run (run 1 sampai 7)</text>
+<text x="170" y="135" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#524E46">Satu kelompok = satu run k6 (12 VU, 12 detik). Satu batang = satu stack. Garis putus-putus = median.</text>
+<text x="170" y="172" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">Container 1 core, 1 GB. Docker. Skala sama untuk semua run.</text>
+<line x1="170" y1="830" x2="1740" y2="830" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="154" y="839" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">0</text>
+<line x1="170" y1="696.6666666666667" x2="1740" y2="696.6666666666667" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="154" y="705.6666666666667" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">10,000</text>
+<line x1="170" y1="563.3333333333334" x2="1740" y2="563.3333333333334" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="154" y="572.3333333333334" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">20,000</text>
+<line x1="170" y1="430" x2="1740" y2="430" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="154" y="439" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">30,000</text>
+<line x1="170" y1="296.66666666666674" x2="1740" y2="296.66666666666674" stroke="#141414" stroke-opacity="0.12" stroke-width="2"/>
+<text x="154" y="305.66666666666674" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#524E46">40,000</text>
+<line x1="170" y1="826.5514666666667" x2="1740" y2="826.5514666666667" stroke="#1E4E8C" stroke-width="3" stroke-dasharray="14 10" stroke-opacity="0.7"/>
+<line x1="170" y1="561.4706666666666" x2="1740" y2="561.4706666666666" stroke="#D9381E" stroke-width="3" stroke-dasharray="14 10" stroke-opacity="0.7"/>
+<line x1="170" y1="513.1289333333334" x2="1740" y2="513.1289333333334" stroke="#1B6B44" stroke-width="3" stroke-dasharray="14 10" stroke-opacity="0.7"/>
+<rect x="182.1428571428571" y="824.922002839252" width="60" height="5.077997160748055" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="212.1428571428571" y="814.922002839252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">381</text>
+<rect x="252.1428571428571" y="561.47061398561" width="60" height="268.52938601438996" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="282.1428571428571" y="551.47061398561" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">20,140</text>
+<rect x="322.1428571428571" y="520.3027537056441" width="60" height="309.69724629435586" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="352.1428571428571" y="510.30275370564414" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">23,227</text>
+<text x="282.1428571428571" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 1</text>
+<rect x="406.42857142857144" y="825.013557663998" width="60" height="4.986442336002028" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="436.42857142857144" y="815.013557663998" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">374</text>
+<rect x="476.42857142857144" y="381.2894035685562" width="60" height="448.7105964314438" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="506.42857142857144" y="371.2894035685562" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">33,653</text>
+<rect x="546.4285714285714" y="513.1289498563843" width="60" height="316.87105014361566" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="576.4285714285714" y="503.12894985638434" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">23,765</text>
+<text x="506.42857142857144" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 2</text>
+<rect x="630.7142857142857" y="825.88715343294" width="60" height="4.112846567060046" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="660.7142857142857" y="815.88715343294" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">308</text>
+<rect x="700.7142857142857" y="348.63680649987333" width="60" height="481.36319350012667" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="730.7142857142857" y="338.63680649987333" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">36,102</text>
+<rect x="770.7142857142857" y="292.22290494732044" width="60" height="537.7770950526796" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="800.7142857142857" y="282.22290494732044" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">40,333</text>
+<text x="730.7142857142857" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 3</text>
+<rect x="855" y="826.6972310791305" width="60" height="3.302768920869539" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="885" y="816.6972310791305" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">248</text>
+<rect x="925" y="384.36076473259726" width="60" height="445.63923526740274" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="955" y="374.36076473259726" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">33,423</text>
+<rect x="995" y="251.72230464228232" width="60" height="578.2776953577177" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1025" y="241.72230464228232" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">43,371</text>
+<text x="955" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 4</text>
+<rect x="1079.2857142857142" y="827.4100435163241" width="60" height="2.5899564836759055" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1109.2857142857142" y="817.4100435163241" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">194</text>
+<rect x="1149.2857142857142" y="578.6833080288962" width="60" height="251.31669197110375" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1179.2857142857142" y="568.6833080288962" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">18,849</text>
+<rect x="1219.2857142857142" y="373.38145611887387" width="60" height="456.61854388112613" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1249.2857142857142" y="363.38145611887387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">34,246</text>
+<text x="1179.2857142857142" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 5</text>
+<rect x="1303.5714285714284" y="826.64057811755" width="60" height="3.359421882449965" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1333.5714285714284" y="816.64057811755" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">252</text>
+<rect x="1373.5714285714284" y="569.1608302683092" width="60" height="260.83916973169084" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1403.5714285714284" y="559.1608302683092" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">19,563</text>
+<rect x="1443.5714285714284" y="530.1986478916863" width="60" height="299.8013521083137" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1473.5714285714284" y="520.1986478916863" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">22,485</text>
+<text x="1403.5714285714284" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 6</text>
+<rect x="1527.857142857143" y="826.5514067267665" width="60" height="3.4485932732335414" fill="#1E4E8C" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1557.857142857143" y="816.5514067267665" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">259</text>
+<rect x="1597.857142857143" y="564.8943800927748" width="60" height="265.1056199072252" fill="#D9381E" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1627.857142857143" y="554.8943800927748" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">19,883</text>
+<rect x="1667.857142857143" y="519.6706767225892" width="60" height="310.3293232774108" fill="#1B6B44" fill-opacity="0.9" stroke="#141414" stroke-width="2"/>
+<text x="1697.857142857143" y="509.6706767225892" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#141414">23,275</text>
+<text x="1627.857142857143" y="880" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#141414">Run 7</text>
+<rect x="170" y="904" width="30" height="30" fill="#1E4E8C" stroke="#141414" stroke-width="2"/>
+<text x="214" y="930" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141414">Laravel PHP, median 259</text>
+<rect x="590" y="904" width="30" height="30" fill="#D9381E" stroke="#141414" stroke-width="2"/>
+<text x="634" y="930" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141414">Laravel Go, median 20,140</text>
+<rect x="1010" y="904" width="30" height="30" fill="#1B6B44" stroke="#141414" stroke-width="2"/>
+<text x="1054" y="930" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141414">Laravel Rust, median 23,765</text>
+</svg>
